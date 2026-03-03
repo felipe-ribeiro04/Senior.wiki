@@ -1,5 +1,3 @@
-# Objetivos Específicos
-
 1. **Cadastro e perfis completos**
    - Permitir que cuidadores criem perfis com qualificação, experiências, disponibilidade, preços e documentos.
    - Permitir que familiares criem perfis de pacientes (dados básicos, condições médicas, contatos de emergência).
